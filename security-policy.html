@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dreamy Sweets</title>
+        <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+        <link rel="preconnect" href="https://unpkg.com" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="preconnect"
+            href="https://cdnjs.cloudflare.com"
+            crossorigin
+        />
+        <link rel="preconnect" href="https://photo.znews.vn" crossorigin />
+
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+
+        <link
+            href="https://unpkg.com/sakura-js@1.1.1/dist/sakura.min.css"
+            rel="stylesheet"
+        />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap"
+            rel="stylesheet"
+        />
+
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+        />
+
+        <link
+            rel="apple-touch-icon"
+            sizes="57x57"
+            href="./assets/favicon/apple-icon-57x57.png"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="60x60"
+            href="./assets/favicon/apple-icon-60x60.png"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="72x72"
+            href="./assets/favicon/apple-icon-72x72.png"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="76x76"
+            href="./assets/favicon/apple-icon-76x76.png"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="114x114"
+            href="./assets/favicon/apple-icon-114x114.png"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="120x120"
+            href="./assets/favicon/apple-icon-120x120.png"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="144x144"
+            href="./assets/favicon/apple-icon-144x144.png"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="152x152"
+            href="./assets/favicon/apple-icon-152x152.png"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="./assets/favicon/apple-icon-180x180.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="192x192"
+            href="./assets/favicon/android-icon-192x192.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="./assets/favicon/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="96x96"
+            href="./assets/favicon/favicon-96x96.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="./assets/favicon/favicon-16x16.png"
+        />
+        <link rel="manifest" href="./assets/favicon/manifest.json" />
+        <meta name="msapplication-TileColor" content="#ffffff" />
+        <meta
+            name="msapplication-TileImage"
+            content="./assets/favicon/ms-icon-144x144.png"
+        />
+        <meta name="theme-color" content="#FFF8E1" />
+        <link rel="stylesheet" href="assets/css/style.css" />
+    </head>
+
+    <body>
+        <header>
+            <nav
+                id="mainNavbar"
+                class="navbar navbar-expand-lg navbar-dark fixed-top d-flex align-items-center m-0 p-0"
+            >
+                <div class="container-fluid mx-4 p-2">
+                    <a
+                        class="navbar-brand d-flex align-items-center ps-5"
+                        href="./index.html"
+                    >
+                        <img
+                            src="./assets/favicon/favicon-32x32.png"
+                            alt="Logo"
+                            width="30"
+                            height="30"
+                            class="d-inline-block align-text-top"
+                        />
+                        <span class="fs-4 ps-3 nav-brand">DreamySweets</span>
+                    </a>
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavDropdown"
+                        aria-controls="navbarNavDropdown"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <div
+                        class="collapse navbar-collapse"
+                        id="navbarNavDropdown"
+                    >
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a
+                                    class="nav-link"
+                                    aria-current="page"
+                                    href="./index.html"
+                                    >Trang Chủ</a
+                                >
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link" href="./list.html">
+                                    Menu
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a
+                                            class="dropdown-item"
+                                            href="./list.html"
+                                            data-filter="banh-ngot"
+                                            >Bánh ngọt</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="dropdown-item"
+                                            href="./list.html"
+                                            data-filter="banh-man"
+                                            >Bánh mặn</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="dropdown-item"
+                                            href="./list.html"
+                                            data-filter="nuoc-uong"
+                                            >Nước uống</a
+                                        >
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./contact.html"
+                                    >Liên Hệ</a
+                                >
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link" href="./blog.html">
+                                    Tin Tức
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a
+                                            class="dropdown-item"
+                                            href="./blog.html"
+                                            >Blog</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="dropdown-item"
+                                            href="./blog.html"
+                                            >Ưu Đãi</a
+                                        >
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <div
+                                    class="d-flex align-items-center justify-content-center mb-3"
+                                    style="transform: translate(0, 25%)"
+                                >
+                                    <a
+                                        href="#"
+                                        id="searchButton"
+                                        class="nav-link cart-icon me-2"
+                                    >
+                                        <i
+                                            class="fa-solid fa-magnifying-glass"
+                                        ></i>
+                                    </a>
+                                    <a
+                                        href="./cart.html"
+                                        id="cartButton"
+                                        class="nav-link cart-icon me-2"
+                                    >
+                                        <i
+                                            class="fas fa-shopping-cart fa-lg"
+                                        ></i>
+                                        <i
+                                            class="badge bg-danger rounded-pill cart-count cart"
+                                            >0</i
+                                        >
+                                    </a>
+                                    <a
+                                        href="#"
+                                        id="notifyButton"
+                                        class="nav-link cart-icon me-2"
+                                    >
+                                        <i class="fa-solid fa-bell"></i>
+                                        <i
+                                            class="badge bg-danger rounded-pill cart-count"
+                                            >0</i
+                                        >
+                                    </a>
+                                </div>
+                            </li>
+
+                            <li class="nav-item" id="guest-controls">
+                                <div
+                                    class="d-flex ms-lg-2 align-items-center justify-content-center"
+                                >
+                                    <button
+                                        id="openLoginButton"
+                                        class="btn btn-sm"
+                                    >
+                                        Đăng Nhập
+                                    </button>
+                                    <button
+                                        id="openRegisterButton"
+                                        class="btn btn-sm ms-2"
+                                    >
+                                        Đăng Ký
+                                    </button>
+                                </div>
+                            </li>
+
+                            <li
+                                class="nav-item dropdown hidden m-0 p-0"
+                                id="user-controls"
+                                style="transform: translate(0, -10%)"
+                            >
+                                <a
+                                    class="nav-link dropdown-toggle d-flex align-items-center"
+                                    href="#"
+                                >
+                                    <span>Hi, Admin!</span>
+                                    <span class="avatar-frame">
+                                        <img
+                                            src="./assets/img/avatar.jpg"
+                                            alt="Avatar"
+                                            class="avatar"
+                                        />
+                                    </span>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a
+                                            class="dropdown-item"
+                                            href="./user-profile.html"
+                                        >
+                                            <span class="thumbnail-frame">
+                                                <i class="fa-solid fa-user"></i>
+                                            </span>
+                                            <span>User profile</span></a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="#">
+                                            <span class="thumbnail-frame">
+                                                <i
+                                                    class="fa-solid fa-box-archive"
+                                                ></i>
+                                            </span>
+                                            <span>Đơn mua</span></a
+                                        >
+                                    </li>
+                                    <li><hr class="dropdown-divider" /></li>
+                                    <li>
+                                        <a
+                                            class="dropdown-item"
+                                            id="logout-btn"
+                                            href="#"
+                                        >
+                                            <span class="thumbnail-frame">
+                                                <i
+                                                    class="fa-solid fa-arrow-right-from-bracket"
+                                                ></i>
+                                            </span>
+                                            <span>Đăng xuất</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <section>
+                <div class="container text-start my-5">
+                    <div class="row">
+                        <h2 class="title">1. Mục đích thu thập:</h2>
+                        <p>
+                            Chúng tôi thu thập thông tin cá nhân chỉ cần thiết
+                            nhằm phục vụ cho các mục đích:
+                        </p>
+                        <ul>
+                            <li>
+                                Đơn Hàng: để xử lý các vấn đề liên quan đến đơn
+                                đặt hàng của khách hàng;
+                            </li>
+                            <li>
+                                Duy Trì Tài Khoản: để tạo và duy trì tài khoản
+                                của khách hàng với chúng tôi, bao gồm cả các
+                                Chương trình Khách hàng Thân thiết hoặc các
+                                chương trình khác đi kèm với tài khoản của khách
+                                hàng;
+                            </li>
+                            <li>
+                                Dịch Vụ Chăm Sóc Khách Hàng: bao gồm các phản
+                                hồi cho các yêu cầu, khiếu nại và phản hồi của
+                                khách hàng;
+                            </li>
+                            <li>
+                                Cá Nhân Hóa: Chúng tôi có thể tổ hợp dữ liệu
+                                được thu thập để có một cái nhìn hoàn chỉnh hơn
+                                về một người tiêu dùng và từ đó cho phép chúng
+                                tôi phục vụ tốt hơn với sự cá nhân hóa mạnh hơn
+                                ở các khía cạnh, bao gồm nhưng không giới hạn:
+                                <ul>
+                                    <li>
+                                        Để cải thiện và cá nhân hóa trải nghiệm
+                                        của khách hàng
+                                    </li>
+                                    <li>
+                                        Để cải thiện các sản phẩm, dịch vụ, điều
+                                        chỉnh phù hợp với các nhu cầu được cá
+                                        thể hóa và đi đến những ý tưởng sản
+                                        phẩm, dịch vụ mới
+                                    </li>
+                                    <li>
+                                        Để phục vụ khách hàng với những giới
+                                        thiệu, quảng cáo được điều chỉnh phù hợp
+                                        với sự quan tâm của khách hàng.
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                An Ninh: cho các mục đích ngăn ngừa các hoạt
+                                động phá hủy tài khoản người dùng của khách hàng
+                                hoặc các hoạt động giả mạo khách hàng.
+                            </li>
+                            <li>
+                                Theo yêu cầu của pháp luật: tùy quy định của
+                                pháp luật vào từng thời điểm, chúng tôi có thể
+                                thu thập, lưu trữ và cung cấp theo yêu cầu của
+                                cơ quan nhà nước có thẩm quyền.
+                            </li>
+                        </ul>
+                        <h2 class="title">2. Phạm vi thu thập:</h2>
+                        <p>Chúng tôi thu thập thông tin khách hàng khi:</p>
+                        <ul>
+                            <li>
+                                Khách hàng giao dịch trực tiếp với chúng tôi
+                                <p>
+                                    Thông tin cá nhân của các bạn cung cấp chủ
+                                    yếu trên trang website của chúng tôi. Thông
+                                    tin bao gồm: Họ tên, ngày sinh, địa chỉ, số
+                                    điện thoại, email, chi tiết thanh toán, chi
+                                    tiết thanh toán tài khoản ngân hàng.
+                                </p>
+                                <p>
+                                    Chi tiết đơn đặt hàng của khách hàng được
+                                    chúng tôi lưu giữ nhưng vì lý do bảo mật nên
+                                    chúng tôi không công khai trực tiếp được.
+                                </p>
+                            </li>
+                            <li>
+                                Khách hàng tương tác với chúng tôi
+                                <p>
+                                    Chúng tôi sử dụng cookies và công nghệ dấu
+                                    khác để thu thập một số thông tin khi bạn
+                                    tương tác với trang mua sắm.
+                                </p>
+                                <p>
+                                    Chúng tôi dùng cookie để tiện cho bạn vào
+                                    trang web (ví dụ: ghi nhớ tên truy cập khi
+                                    bạn muốn vào thay đổi lại giỏ mua hàng mà
+                                    không cần phải nhập lại địa chỉ email của
+                                    mình) và không đòi hỏi bất kỳ thông tin nào
+                                    về bạn (ví dụ: mục tiêu quảng cáo).Trình
+                                    duyệt của bạn có thể được thiết lập không sử
+                                    dụng cookie nhưng điều này sẽ hạn chế quyền
+                                    sử dụng của bạn trên trang web. Xin vui lòng
+                                    chấp nhận cam kết của chúng tôi là cookie
+                                    không bao gồm bất cứ chi tiết cá nhân riêng
+                                    tư nào và an toàn với virus.
+                                </p>
+                            </li>
+                            <li>
+                                Các nguồn hợp pháp khác
+                                <p>
+                                    Chúng tôi có thể thu thập thông tin của bạn
+                                    trên các nguồn hợp pháp khác.
+                                </p>
+                            </li>
+                        </ul>
+                        <h2 class="title">3. Thời gian lưu trữ:</h2>
+                        <ul>
+                            <li>
+                                Thông tin khách hàng được lưu trữ cho đến khi
+                                nhận được yêu cầu huỷ bỏ của khách hàng, hoặc
+                                khách hàng tự đăng nhập để huỷ bỏ.
+                            </li>
+                            <li>
+                                Mọi thông tin của khách hàng đều được lưu trữ
+                                trên máy chủ của https://dreamysweets.com/
+                            </li>
+                        </ul>
+                        <h2 class="title">
+                            4. Thông tin Khách hàng đối với bên thứ ba
+                        </h2>
+                        <p>
+                            Chúng tôi cam kết không cung cấp thông tin khách
+                            hàng với bất kì bên thứ ba nào, trừ những trường hợp
+                            sau:
+                        </p>
+                        <ul>
+                            <li>
+                                Các đối tác là bên cung cấp dịch vụ cho chúng
+                                tôi liên quan đến thực hiện đơn hàng và chỉ giới
+                                hạn trong phạm vi thông tin cần thiết cũng như
+                                áp dụng các quy định đảm bảo an ninh, bảo mật
+                                các thông tin cá nhân.
+                            </li>
+                            <li>
+                                Chúng tôi có thể sử dụng dịch vụ từ một nhà cung
+                                cấp dịch vụ là bên thứ ba để thực hiện một số
+                                hoạt động liên quan đến website
+                                https://dreamysweets.com và khi đó bên thứ ba
+                                này có thể truy cập hoặc xử lý các thông tin cá
+                                nhân trong quá trình cung cấp các dịch vụ đó.
+                                Chúng tôi yêu cầu các bên thứ ba này tuân thủ
+                                mọi luật lệ về bảo vệ thông tin cá nhân liên
+                                quan và các yêu cầu về an ninh liên quan đến
+                                thông tin cá nhân.
+                            </li>
+                            <li>
+                                Các chương trình có tính liên kết, đồng thực
+                                hiện, thuê ngoài cho các mục đích được nêu tại
+                                Mục 1 và luôn áp dụng các yêu cầu bảo mật thông
+                                tin cá nhân.
+                            </li>
+                            <li>
+                                Yêu cầu pháp lý: Chúng tôi có thể tiết lộ các
+                                thông tin cá nhân nếu điều đó do luật pháp yêu
+                                cầu và việc tiết lộ như vậy là cần thiết một
+                                cách hợp lý để tuân thủ các quy trình pháp lý.
+                            </li>
+                            <li>
+                                Chuyển giao kinh doanh (nếu có): trong trường
+                                hợp sáp nhập, hợp nhất toàn bộ hoặc một phần với
+                                công ty khác, người mua sẽ có quyền truy cập
+                                thông tin được chúng tôi lưu trữ, duy trì trong
+                                đó bao gồm cả thông tin cá nhân.
+                            </li>
+                        </ul>
+                        <h2 class="title">5. An toàn dữ liệu</h2>
+                        <p>
+                            Chúng tôi luôn nỗ lực để giữ an toàn thông tin cá
+                            nhân của khách hàng, chúng tôi đã và đang thực hiện
+                            nhiều biện pháp an toàn, bao gồm:
+                        </p>
+                        <ul>
+                            <li>
+                                Bảo đảm an toàn trong môi trường vận hành: chúng
+                                tôi lưu trữ thông tin cá nhân khách hàng trong
+                                môi trường vận hành an toàn và chỉ có nhân viên,
+                                đại diện và nhà cung cấp dịch vụ có thể truy cập
+                                trên cơ sở cần phải biết. Chúng tôi tuân theo
+                                các tiêu chuẩn ngành, pháp luật trong việc bảo
+                                mật thông tin cá nhân khách hàng.
+                            </li>
+                            <li>
+                                Trong trường hợp máy chủ lưu trữ thông tin bị
+                                hacker tấn công dẫn đến mất mát dữ liệu cá nhân
+                                khách hàng, chúng tôi sẽ có trách nhiệm thông
+                                báo vụ việc cho cơ quan chức năng để điều tra xử
+                                lý kịp thời và thông báo cho khách hàng được
+                                biết.
+                            </li>
+                            <li>
+                                Các thông tin thanh toán: được bảo mật theo tiêu
+                                chuẩn ngành.
+                            </li>
+                        </ul>
+                        <h2 class="title">
+                            6. Quyền lợi của khách hàng đối với thông tin cá
+                            nhân
+                        </h2>
+                        <ul>
+                            <li>
+                                Khách hàng có quyền cung cấp thông tin cá nhân
+                                cho chúng tôi và có thể thay đổi quyết định đó
+                                vào bất cứ lúc nào.
+                            </li>
+                            <li>
+                                Khách hàng có quyền tự kiểm tra, cập nhật, điều
+                                chỉnh thông tin cá nhân của mình bằng cách đăng
+                                nhập vào tài khoản và chỉnh sửa thông tin cá
+                                nhân hoặc yêu cầu chúng tôi thực hiện việc này.
+                            </li>
+                        </ul>
+                        <h2 class="title">
+                            7. Yêu cầu xóa bỏ thông tin cá nhân
+                        </h2>
+                        <ul>
+                            <li>
+                                Khách hàng có quyền yêu cầu xóa bỏ hoàn toàn các
+                                thông tin cá nhân lưu trữ trên hệ thống của
+                                chúng tôi bất cứ khi nào.
+                            </li>
+                            <li>
+                                Khách hàng gửi thư điện tử về địa chỉ
+                                contact@dreamysweets.com để yêu cầu xóa bỏ thông
+                                tin cá nhân hoàn toàn khỏi hệ thống.
+                            </li>
+                        </ul>
+                        <h2 class="title">8. Thông tin liên hệ</h2>
+                        <p>
+                            Nếu bạn có câu hỏi hoặc bất kỳ thắc mắc nào về Chính
+                            Sách này hoặc thực tế việc thu thập, quản lý thông
+                            tin cá nhân của chúng tôi, xin vui lòng liên hệ với
+                            chúng tôi bằng cách:
+                        </p>
+                        <ul>
+                            <li>Gọi điện thoại đến hotline: 0909.123.456</li>
+                            <li>
+                                Gửi thư điện tử đến địa chỉ email:
+                                contact@dreamysweets.com
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer mt-auto text-center pt-5 pb-0">
+            <div class="container footer-content">
+                <div class="row">
+                    <div class="col-12 col-md-3">
+                        <a class="footer-logo mb-2" href="./index.html">
+                            <img
+                                src="./assets/favicon/favicon-32x32.png"
+                                alt="Logo"
+                                width="40"
+                                height="40"
+                                class="me-2"
+                            />
+                            <span class="fs-4 fw-bold brand-name"
+                                >DreamySweets</span
+                            >
+                        </a>
+                        <p class="slogan">Ngọt ngất ngây, vui cả ngày! 💖</p>
+                        <div class="contact-info">
+                            <div class="contact-info-content w-100">
+                                <p class="contact-info-item mb-1">
+                                    <i class="fas fa-map-marker-alt"></i> 140 Lê
+                                    Trọng Tấn, P.Tây Thạnh
+                                </p>
+                                <p class="contact-info-item mb-1">
+                                    <a href="mailto:sale@dreamysweets.com">
+                                        <i class="fas fa-envelope"></i>
+                                        sale@dreamysweets.com
+                                    </a>
+                                </p>
+                                <p class="contact-info-item mb-1">
+                                    <a href="tel:+84909123456">
+                                        <i class="fas fa-phone"></i>
+                                        0909.123.456
+                                    </a>
+                                </p>
+                                <div class="social-icons w-100 mt-3">
+                                    <a
+                                        href="http://m.me/cailonuong"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        ><i class="fab fa-facebook-f"></i
+                                    ></a>
+
+                                    <a
+                                        href="https://www.instagram.com/cailonuong/"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        ><i class="fab fa-instagram"></i
+                                    ></a>
+
+                                    <a
+                                        href="https://www.tiktok.com/@cailonuong"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        ><i class="fa-brands fa-tiktok"></i
+                                    ></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-3 mt-3">
+                        <h5 class="fs-2 fw-bold">Hỗ Trợ</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="./delivery-policy.html"
+                                    >Chính Sách Giao Hàng</a
+                                >
+                            </li>
+                            <li>
+                                <a href="./return-policy.html"
+                                    >Chính Sách Đổi Trả - Hoàn Tiền</a
+                                >
+                            </li>
+                            <li>
+                                <a href="./payment-method.html"
+                                    >Phương thức thanh toán</a
+                                >
+                            </li>
+                            <li>
+                                <a href="./payment-policy.html"
+                                    >Điều khoản và chính sách thanh toán</a
+                                >
+                            </li>
+                            <li>
+                                <a href="./security-policy.html"
+                                    >Chính Sách Bảo Mật</a
+                                >
+                            </li>
+                            <li><a href="#!">FAQs</a></li>
+                            <li><a href="./contact.html">Liên Hệ</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-6 mt-2">
+                        <h5 class="fs-2 fw-bold mb-3 text-uppercase">
+                            Ghé Tiệm Nha!
+                        </h5>
+                        <div
+                            class="map-container"
+                            style="
+                                border-radius: 15px;
+                                overflow: hidden;
+                                border: 2px solid #ffcdd2;
+                                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                            "
+                        >
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15676.313244455225!2d106.63868653295151!3d10.80531413082859!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752be27d8b4f4d%3A0x92dcba2950430867!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBDw7RuZyBUaMawxqFuZyBUUC4gSOG7kyBDaMOtIE1pbmggKEhVSVQp!5e0!3m2!1svi!2sus!4v1764786382586!5m2!1svi!2sus"
+                                width="100%"
+                                height="250"
+                                style="border: 0"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                            ></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copyright text-center w-100">
+                <p class="copyright-text">&copy; 2025 DreamySweets.</p>
+            </div>
+        </footer>
+
+        <div id="searchModal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <div class="modal-background-image"></div>
+                <div class="form-container overflow-hidden">
+                    <h2>Tìm kiếm 🔍</h2>
+
+                    <form id="search-form">
+                        <div class="input-group">
+                            <label for="search-input"
+                                >Bạn muốn tìm sản phẩm gì?</label
+                            >
+                            <input
+                                type="text"
+                                id="search-input"
+                                name="search-term"
+                                autocomplete="off"
+                                placeholder="Nhập tên sản phẩm"
+                                required
+                            />
+                        </div>
+
+                        <button type="submit" class="form-button">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            Tìm ngay
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div id="loginModal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <div class="modal-background-image"></div>
+                <div class="form-container">
+                    <h2>Đăng nhập 🍰</h2>
+                    <form id="login-form">
+                        <div class="input-group">
+                            <label for="login-username">Tên đăng nhập:</label>
+                            <input
+                                type="text"
+                                id="login-username"
+                                name="username"
+                                autocomplete="username"
+                                placeholder="Nhập tên đăng nhập"
+                                required
+                            />
+                        </div>
+                        <div class="input-group">
+                            <label for="login-password">Mật khẩu:</label>
+                            <input
+                                type="password"
+                                id="login-password"
+                                name="password"
+                                autocomplete="current-password"
+                                placeholder="Nhập mật khẩu"
+                                required
+                            />
+                        </div>
+                        <div
+                            class="login-options d-flex justify-content-between align-items-center mb-3"
+                        >
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    value=""
+                                    id="rememberMe"
+                                />
+                                <label
+                                    class="form-check-label"
+                                    for="rememberMe"
+                                >
+                                    Remember Me
+                                </label>
+                            </div>
+
+                            <div>
+                                <a href="#" class="forgot-password-link"
+                                    >Quên mật khẩu?</a
+                                >
+                            </div>
+                        </div>
+                        <button type="submit" class="form-button">
+                            Đăng nhập
+                        </button>
+                        <p
+                            class="switch-link d-flex justify-content-center align-items-center flex-wrap"
+                        >
+                            <span>Chưa có tài khoản?&nbsp;</span>
+                            <a id="showRegisterLink">Đăng ký ngay!</a>
+                        </p>
+                        <hr />
+                        <div class="social-login-container">
+                            <p class="divider-text">Hoặc tiếp tục với</p>
+
+                            <div class="social-buttons">
+                                <button
+                                    type="button"
+                                    class="social-btn pink-outline-btn"
+                                    onclick="showMaintenanceAlert()"
+                                    title="Google"
+                                >
+                                    <i class="fab fa-google social-icon"></i>
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="social-btn pink-outline-btn"
+                                    onclick="showMaintenanceAlert()"
+                                    title="Facebook"
+                                >
+                                    <i
+                                        class="fab fa-facebook-f social-icon"
+                                    ></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div id="registerModal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <div class="modal-background-image"></div>
+                <div class="form-container">
+                    <h2>Đăng ký 💖</h2>
+                    <form>
+                        <div class="input-group">
+                            <label for="reg-username">Tên đăng nhập:</label>
+                            <input
+                                type="text"
+                                id="reg-username"
+                                name="username"
+                                autocomplete="username"
+                                placeholder="Tên đăng nhập"
+                                required
+                            />
+                        </div>
+                        <div class="input-group">
+                            <label for="reg-email">Email:</label>
+                            <input
+                                type="email"
+                                id="reg-email"
+                                name="email"
+                                autocomplete="email"
+                                placeholder="Email để nhận ưu đãi"
+                                required
+                            />
+                        </div>
+                        <div class="input-group">
+                            <label for="reg-password">Mật khẩu:</label>
+                            <input
+                                type="password"
+                                id="reg-password"
+                                name="password"
+                                autocomplete="new-password"
+                                placeholder="Mật khẩu"
+                                required
+                            />
+                        </div>
+                        <div class="input-group">
+                            <label for="reg-confirm-password"
+                                >Xác nhận mật khẩu:</label
+                            >
+                            <input
+                                type="password"
+                                id="reg-confirm-password"
+                                name="confirm-password"
+                                placeholder="Nhập lại mật khẩu"
+                                required
+                            />
+                        </div>
+                        <button type="submit" class="form-button">
+                            Đăng ký
+                        </button>
+                        <p class="switch-link">
+                            <span>Đã có tài khoản?&nbsp;</span>
+                            <a id="showLoginLink">Đăng nhập ngay!</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div id="fixed-social" class="fixed-social">
+            <ul class="fixed-social-container">
+                <li class="social-item">
+                    <a href="tel:+84909123456" class="social-link"></a>
+                    <div class="icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                </li>
+                <li class="social-item">
+                    <a
+                        href="https://zalo.me/779722109068135389"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-link"
+                    ></a>
+                    <div class="icon">Zalo</div>
+                </li>
+                <li class="social-item">
+                    <a
+                        href="http://m.me/cailonuong"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-link"
+                    ></a>
+                    <div class="icon">
+                        <i class="fa-brands fa-facebook-messenger"></i>
+                    </div>
+                </li>
+                <li class="social-item">
+                    <a href="#" class="social-link"></a>
+                    <div class="icon">
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://unpkg.com/sakura-js@1.1.1/dist/sakura.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="./assets/js/script.js"></script>
+        <script src="./assets/js/slider.js"></script>
+    </body>
+</html>
